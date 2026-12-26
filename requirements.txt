@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit>=1.50
+joblib
+pytest
+pyarrow
+plotly
+holidays
